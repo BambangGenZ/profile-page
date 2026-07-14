@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+coverage/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+artifacts/
+.docker/
+.git/
