@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">AI tutorial illustration</title>
+  <desc id="desc">A warm illustration of an AI learning tutorial.</desc>
+  <rect width="640" height="360" rx="24" fill="#202a2f"/>
+  <circle cx="320" cy="176" r="104" fill="#e7b878"/>
+  <path d="M272 160h96M272 192h58" stroke="#101418" stroke-linecap="round" stroke-width="13"/>
+  <path d="M320 72v-28M320 308v-28M216 176h-28M452 176h-28M247 103l-20-20M413 269l-20-20M393 103l20-20M227 269l20-20" stroke="#9be564" stroke-linecap="round" stroke-width="9"/>
+  <path d="M286 248c22 17 46 17 68 0" fill="none" stroke="#101418" stroke-linecap="round" stroke-width="10"/>
+</svg>

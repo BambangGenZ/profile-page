@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Developer dashboard illustration</title>
+  <desc id="desc">A dark dashboard with mint interface panels.</desc>
+  <rect width="640" height="360" rx="24" fill="#182026"/>
+  <rect x="40" y="42" width="560" height="276" rx="16" fill="#101418" stroke="#34433f" stroke-width="3"/>
+  <circle cx="70" cy="70" r="7" fill="#e7b878"/>
+  <circle cx="94" cy="70" r="7" fill="#9be564"/>
+  <rect x="72" y="112" width="154" height="166" rx="12" fill="#202a2f"/>
+  <rect x="252" y="112" width="304" height="72" rx="12" fill="#9be564"/>
+  <rect x="252" y="204" width="142" height="74" rx="12" fill="#202a2f"/>
+  <rect x="414" y="204" width="142" height="74" rx="12" fill="#e7b878"/>
+  <path d="M104 146h88M104 174h58M104 202h76" stroke="#aab7b0" stroke-linecap="round" stroke-width="10"/>
+</svg>

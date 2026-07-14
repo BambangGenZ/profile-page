@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Systems note illustration</title>
+  <desc id="desc">A cozy note with connected system ideas.</desc>
+  <rect width="640" height="360" rx="24" fill="#182026"/>
+  <path d="M126 82h388v196H126z" fill="#e7b878"/>
+  <path d="M126 82h388v42H126z" fill="#9be564"/>
+  <circle cx="154" cy="103" r="7" fill="#101418"/>
+  <circle cx="178" cy="103" r="7" fill="#101418"/>
+  <path d="M190 166h192M190 202h248M190 238h146" stroke="#101418" stroke-linecap="round" stroke-width="12"/>
+  <path d="M436 174l26 20-26 20" fill="none" stroke="#9be564" stroke-linecap="round" stroke-linejoin="round" stroke-width="10"/>
+</svg>
