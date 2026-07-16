@@ -2,13 +2,13 @@ import type { Metadata } from "next"
 import "./globals.css"
 
 export const metadata: Metadata = {
-  title: "Alex Morgan — Code, systems, and useful technology",
-  description: "A coding and technology creator sharing practical ideas, builds, and lessons.",
+  title: "Bambang Genz — Developer & kreator teknologi",
+  description: "Seorang kreator teknologi dan developer yang berbagi ide, produk, dan pelajaran praktis.",
 }
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
+    <html lang="id">
       <body>{children}</body>
     </html>
   )
